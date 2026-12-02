@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d4361a26-2f4c-4061-b9d7-da31a21df8dc" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../.idea/.idea/.idea.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../.idea/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modelo/Paso.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/negocio/GestorObjetos.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/interfaz/MainConsola.java" beforeDir="false" afterPath="$PROJECT_DIR$/interfaz/MainConsola.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modelo/Disponibilidad.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/modelo/Favorito.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/modelo/Movimiento.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/modelo/Novedad.java" beforeDir="false" afterPath="$PROJECT_DIR$/modelo/Novedad.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modelo/ObjetoOlvidado.java" beforeDir="false" afterPath="$PROJECT_DIR$/modelo/ObjetoOlvidado.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modelo/Ruta.java" beforeDir="false" afterPath="$PROJECT_DIR$/modelo/Ruta.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/modelo/Servicio.java" beforeDir="false" afterPath="$PROJECT_DIR$/modelo/Servicio.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/negocio/GestorConsultas.java" beforeDir="false" afterPath="$PROJECT_DIR$/negocio/GestorConsultas.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/negocio/GestorEstimaciones.java" beforeDir="false" afterPath="$PROJECT_DIR$/negocio/GestorEstimaciones.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/negocio/GestorNovedades.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/negocio/GestorReportes.java" beforeDir="false" afterPath="$PROJECT_DIR$/negocio/GestorReportes.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/negocio/GestorRutas.java" beforeDir="false" afterPath="$PROJECT_DIR$/negocio/GestorRutas.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "JavierChavez1406"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/JavierChavez1406/RutaUDLA.git",
+    "accountId": "b78369a4-341a-478f-93b9-331b14460305"
+  }
+}]]></component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "customColor": "",
+  "associatedIndex": 4
+}]]></component>
+  <component name="ProjectId" id="3MtdW7zPYCkG5ljXk4XZ9WvJHMh" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.MainConsola.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10968.63" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10968.63" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d4361a26-2f4c-4061-b9d7-da31a21df8dc" name="Changes" comment="" />
+      <created>1796173830476</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796173830476</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
